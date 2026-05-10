@@ -1,0 +1,11 @@
+# 隐私数据：永远不要 push
+sessions/
+state/
+resume/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
