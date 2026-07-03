@@ -1,7 +1,12 @@
-# 隐私数据：永远不要 push
+# 隐私数据双保险：数据现在存 ~/.claude/resume-coach-data/（仓库之外），
+# 但如果误把数据放回 skill 目录，也不会被 push
 sessions/
 state/
 resume/
+scout/
+
+# 本机 Claude Code 配置
+.claude/
 
 # 系统 / 编辑器
 .DS_Store
